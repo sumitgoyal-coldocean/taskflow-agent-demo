@@ -1,0 +1,16 @@
+{
+  "name": "taskflow-agent-demo",
+  "version": "1.0.0",
+  "description": "A tiny portfolio app with seeded bugs, for testing the TaskFlow coding agent end to end",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

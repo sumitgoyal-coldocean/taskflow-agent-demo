@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio · Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Portfolio</h1>
+      <p class="summary">
+        Invested <span id="total-invested"></span> ·
+        Current value <span id="total-value"></span> ·
+        Overall <span id="total-gain"></span>
+      </p>
+    </header>
+
+    <main>
+      <label>
+        Sort by
+        <select id="sort">
+          <option value="value">Value</option>
+          <option value="symbol">Symbol</option>
+          <option value="quantity">Quantity</option>
+        </select>
+      </label>
+
+      <table id="holdings">
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Sector</th>
+            <th class="num">Qty</th>
+            <th class="num">Price</th>
+            <th class="num">Value</th>
+            <th class="num">Gain</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <form id="order">
+        <h2>Place an order</h2>
+        <input name="symbol" placeholder="Symbol" required />
+        <input name="quantity" type="number" min="1" placeholder="Quantity" required />
+        <button type="submit">Sumbit order</button>
+      </form>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
