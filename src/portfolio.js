@@ -31,7 +31,7 @@ export function totalCost(holdings) {
  */
 export function gainPercent(cost, value) {
   if (cost === 0) return 0;
-  return ((value - cost) / value) * 100;
+  return ((value - cost) / cost) * 100;
 }
 
 /** Holdings sorted by a column, largest first for numbers, A→Z for text. */
